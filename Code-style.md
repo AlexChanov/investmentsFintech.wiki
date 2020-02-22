@@ -1,3 +1,9 @@
+## Files and types
+### Global rules
+
+* File should contain only one type definition (there may be exceptions)
+* Type name should be the same as file name
+
 ## Type names
 ### Global rules
 Any type name should be started with a capital letter in Pascal case form.
@@ -43,3 +49,55 @@ enum BreakfastFruit {
 }
 ```
 
+## Comments
+
+### MARKS
+
+Rules:
+
+* Each type definition should be provided by MARK: - TypeName
+* There is only one empty line before mark and only one after.
+
+**Example**
+
+``` swift
+// MARK: - TypeName
+
+final class TypeName { }
+```
+
+* All extensions should have a mark according to protocol:
+
+**Example**
+
+``` swift
+// MARK: - ExampleProtocol
+
+extension ExampleClass: ExampleProtocol { }
+```
+
+### Types
+
+* All types should have a clear little comment about the purpose of this type
+
+**Example**
+
+``` swift
+// MARK: - TypeName
+
+/// Represents car data structure
+struct Car { }
+```
+
+* All cases in enumerations should have a clear description if it is not clear from the enumeration name
+
+**Example**
+
+``` swift
+enum AuthorisationType {
+    /// Identifies that password is used for authorisation
+    case password
+    /// Identifies that oAuth is used for authorisation
+    case oAuth
+}
+```
