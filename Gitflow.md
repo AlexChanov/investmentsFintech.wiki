@@ -8,6 +8,6 @@ We have one main branch in our project — master
 
 * All features/bugs/hotfixes should have its own branch
 * All branches should have linked issue in the project
-* All branches should pass Code Review(add link) before to be merged
+* All branches should pass [[Code Review|Code Review]] before to be merged
 
 
