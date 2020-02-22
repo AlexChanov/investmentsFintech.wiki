@@ -1,1 +1,3 @@
-Welcome to the investmentsFintech wiki!
+# Some helpful links
+
+[[How to Write a Git Commit Message|How to Write a Git Commit Message]]
